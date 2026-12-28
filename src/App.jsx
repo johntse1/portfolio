@@ -1,5 +1,6 @@
 import { AppBar, Box, Button, Card, CardActionArea, CardContent, Chip, Container, Stack, Step, StepContent, StepLabel, Stepper, Toolbar, Typography, useMediaQuery, useTheme } from '@mui/material';
 import { ArrowOutward, Email, GitHub, LinkedIn } from '@mui/icons-material';
+import appIcon from './assets/showcase-icon.png';
 import { featured, links, pipeline, route, skills, stats, work } from './data.js';
 
 const grid = (md, sm = '1fr', xs = '1fr') => ({ display: 'grid', gap: 2, gridTemplateColumns: { xs, sm, md } });
@@ -111,10 +112,14 @@ export default function App() {
         </Section>
 
         <Section id="projects" title="Projects">
-          <Typography variant="h3">Card Stop</Typography>
+          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, mb: 1.5 }}>
+            <Box component="img" src={appIcon} alt="Showcase app icon" sx={{ width: 64, height: 64, borderRadius: 3 }} />
+            <Typography variant="h3">Showcase</Typography>
+          </Box>
           <Typography color="text.secondary" sx={{ mb: 4, maxWidth: 720 }}>
-            A mobile app for trading card collectors and stores to manage singles, sealed products and live inventory. In progress since 2025.
+            A mobile app for trading card collectors and stores to manage singles, sealed products and live inventory. Work in progress.
           </Typography>
+          <Button variant="contained" href="https://showcase-app-zeta.vercel.app/" target="_blank" rel="noopener" endIcon={<ArrowOutward />} sx={{ mb: 4 }}>Visit the landing page</Button>
           <Stepper orientation={wide ? 'horizontal' : 'vertical'} alternativeLabel={wide} activeStep={-1}>
             {pipeline.map(([label, text]) => (
               <Step key={label} active expanded>
