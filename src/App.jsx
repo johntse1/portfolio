@@ -41,9 +41,9 @@ function Hero() {
   return (
     <Container maxWidth="lg" sx={{ py: { xs: 5, md: 9 }, ...grid('1.1fr .9fr'), gap: { xs: 5, md: 10 }, alignItems: 'center' }}>
       <Box>
-        <Typography variant="h1">I build the integrations that keep a business running</Typography>
+        <Typography variant="h1">I own projects from first design to production</Typography>
         <Typography color="text.secondary" sx={{ fontSize: '1.15rem', mt: 3, mb: 4 }}>
-          Full-stack developer working in C#/.NET, SQL Server and React. Software Engineer at Distribution Management in Philadelphia, where I own most integration projects from design through production.
+          Full-stack developer working in C#/.NET, SQL Server and React. Software Engineer at Distribution Management in Philadelphia, where I lead most of our integration work: B2B connections, APIs and automation.
         </Typography>
         <Stack direction="row" useFlexGap spacing={1.5} sx={{ flexWrap: 'wrap' }}>
           <Button variant="contained" href={links.email} startIcon={<Email />}>Get in touch</Button>
