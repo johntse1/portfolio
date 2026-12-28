@@ -1,7 +1,7 @@
 export const links = {
   email: 'mailto:jtse63@gmail.com',
   github: 'https://github.com/johntse1',
-  linkedin: 'https://linkedin.com/in/johntse',
+  linkedin: 'https://www.linkedin.com/in/john-tse/',
 };
 
 export const stats = [
