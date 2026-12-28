@@ -18,7 +18,14 @@ const theme = createTheme({
   },
   components: {
     MuiButton: { defaultProps: { disableElevation: true }, styleOverrides: { root: { padding: '12px 20px' } } },
-    MuiCssBaseline: { styleOverrides: { html: { scrollBehavior: 'smooth' } } },
+    MuiCssBaseline: {
+      styleOverrides: {
+        html: { scrollBehavior: 'smooth' },
+        // Hide the blinking text cursor on page text; selecting and copying still work.
+        body: { caretColor: 'transparent' },
+        'input, textarea, [contenteditable="true"]': { caretColor: 'auto' },
+      },
+    },
   },
 });
 
